@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Task 5.1 - SVG Art</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff0e2;
+            color: #222;
+            margin: 0;
+            padding: 25px;
+        }
+
+        h1 {
+            color: green;
+            text-align: center;
+        }
+
+        p {
+            text-align: center;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 20px;
+            max-width: 950px;
+            margin: 25px auto;
+        }
+
+        .artwork {
+            background-color: white;
+            border: 2px solid #ff8b83;
+            padding: 5px;
+            text-align: center;
+        }
+
+        svg {
+            display: block;
+            width: 200px;
+            height: 300px;
+            max-width: 100%;
+            margin: auto;
+            background-color: #fff;
+        }
+
+        h2 {
+            font-size: 16px;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Learning Task 5.1 - SVG Art</h1>
+    <p>Seven graphical artworks made with SVG elements.</p>
+
+    <div class="gallery">
+
+       
+        <div class="artwork">
+            <h2>1. Line and Circle</h2>
+            <svg width="200" height="300" viewBox="0 0 200 300">
+                <g stroke="#ff8982" stroke-width="5" fill="none">
+                    <line x1="25" y1="35" x2="25" y2="265"/>
+                    <line x1="25" y1="85" x2="175" y2="85"/>
+                    <line x1="25" y1="180" x2="175" y2="180"/>
+                    <line x1="175" y1="35" x2="175" y2="265"/>
+                    <circle cx="65" cy="55" r="28"/>
+                    <circle cx="140" cy="55" r="22"/>
+                    <circle cx="95" cy="145" r="28"/>
+                    <circle cx="155" cy="145" r="22"/>
+                    <circle cx="65" cy="235" r="28"/>
+                    <circle cx="140" cy="235" r="22"/>
+                </g>
+                <g fill="#08b8b1">
+                    <circle cx="65" cy="55" r="15"/>
+                    <circle cx="140" cy="55" r="12"/>
+                    <circle cx="95" cy="145" r="15"/>
+                    <circle cx="155" cy="145" r="12"/>
+                    <circle cx="65" cy="235" r="15"/>
+                    <circle cx="140" cy="235" r="12"/>
+                </g>
+            </svg>
+        </div>
+
+       
+        <div class="artwork">
+            <h2>2. Circle and Rectangle</h2>
+            <svg width="200" height="300" viewBox="0 0 200 300">
+                <rect x="8" y="8" width="184" height="88" fill="#08b8b1"/>
+                <rect x="8" y="106" width="184" height="88" fill="#08b8b1"/>
+                <rect x="8" y="204" width="184" height="88" fill="#08b8b1"/>
+                <g fill="#ff8982">
+                    <circle cx="35" cy="38" r="12"/>
+                    <circle cx="85" cy="38" r="12"/>
+                    <circle cx="135" cy="38" r="12"/>
+                    <circle cx="175" cy="38" r="12"/>
+                    <circle cx="35" cy="136" r="12"/>
+                    <circle cx="85" cy="136" r="12"/>
+                    <circle cx="135" cy="136" r="12"/>
+                    <circle cx="175" cy="136" r="12"/>
+                    <circle cx="35" cy="234" r="12"/>
+                    <circle cx="85" cy="234" r="12"/>
+                    <circle cx="135" cy="234" r="12"/>
+                    <circle cx="175" cy="234" r="12"/>
+                </g>
+            </svg>
+        </div>
+
+       
+        <div class="artwork">
+            <h2>3. Polyline and Circle</h2>
+            <svg width="200" height="300" viewBox="0 0 200 300">
+                <rect width="200" height="300" fill="#f7f2ed"/>
+                <polyline points="0,25 25,0 50,25 75,0 100,25 125,0 150,25 175,0 200,25"
+                          fill="none" stroke="#08b8b1" stroke-width="13"/>
+                <polyline points="0,75 25,50 50,75 75,50 100,75 125,50 150,75 175,50 200,75"
+                          fill="none" stroke="#ffcf35" stroke-width="13"/>
+                <polyline points="0,125 25,100 50,125 75,100 100,125 125,100 150,125 175,100 200,125"
+                          fill="none" stroke="#ff8982" stroke-width="13"/>
+                <polyline points="0,175 25,150 50,175 75,150 100,175 125,150 150,175 175,150 200,175"
+                          fill="none" stroke="#08b8b1" stroke-width="13"/>
+                <polyline points="0,225 25,200 50,225 75,200 100,225 125,200 150,225 175,200 200,225"
+                          fill="none" stroke="#ffcf35" stroke-width="13"/>
+                <polyline points="0,275 25,250 50,275 75,250 100,275 125,250 150,275 175,250 200,275"
+                          fill="none" stroke="#ff8982" stroke-width="13"/>
+                <g fill="#b9aaa5">
+                    <circle cx="35" cy="100" r="12"/>
+                    <circle cx="100" cy="150" r="12"/>
+                    <circle cx="165" cy="100" r="12"/>
+                    <circle cx="35" cy="200" r="12"/>
+                    <circle cx="165" cy="200" r="12"/>
+                </g>
+            </svg>
+        </div>
+
+       
+        <div class="artwork">
+            <h2>4. Polygon and Ellipse</h2>
+            <svg width="200" height="300" viewBox="0 0 200 300">
+                <rect width="200" height="300" fill="#fffaf5"/>
+                <polygon points="0,15 25,40 50,15 75,40 100,15 125,40 150,15 175,40 200,15 200,55 175,80 150,55 125,80 100,55 75,80 50,55 25,80 0,55"
+                         fill="#08b8b1"/>
+                <polygon points="0,105 25,130 50,105 75,130 100,105 125,130 150,105 175,130 200,105 200,145 175,170 150,145 125,170 100,145 75,170 50,145 25,170 0,145"
+                         fill="#ffcf35"/>
+                <polygon points="0,195 25,220 50,195 75,220 100,195 125,220 150,195 175,220 200,195 200,235 175,260 150,235 125,260 100,235 75,260 50,235 25,260 0,235"
+                         fill="#ff8982"/>
+                <g fill="#b8aaa5">
+                    <ellipse cx="35" cy="92" rx="18" ry="28"/>
+                    <ellipse cx="100" cy="92" rx="18" ry="28"/>
+                    <ellipse cx="165" cy="92" rx="18" ry="28"/>
+                    <ellipse cx="35" cy="182" rx="18" ry="28"/>
+                    <ellipse cx="100" cy="182" rx="18" ry="28"/>
+                    <ellipse cx="165" cy="182" rx="18" ry="28"/>
+                </g>
+            </svg>
+        </div>
+
+       
+        <div class="artwork">
+            <h2>5. Circle, Line and Rectangle</h2>
+            <svg width="200" height="300" viewBox="0 0 200 300">
+                <rect x="8" y="8" width="184" height="82" fill="#08b8b1"/>
+                <rect x="8" y="109" width="184" height="82" fill="#08b8b1"/>
+                <rect x="8" y="210" width="184" height="82" fill="#08b8b1"/>
+                <g stroke="#ff8982" stroke-width="4">
+                    <line x1="25" y1="90" x2="25" y2="292"/>
+                    <line x1="65" y1="90" x2="65" y2="292"/>
+                    <line x1="105" y1="90" x2="105" y2="292"/>
+                    <line x1="145" y1="90" x2="145" y2="292"/>
+                    <line x1="185" y1="90" x2="185" y2="292"/>
+                </g>
+                <g fill="#ff8982">
+                    <circle cx="25" cy="48" r="12"/>
+                    <circle cx="65" cy="48" r="12"/>
+                    <circle cx="105" cy="48" r="12"/>
+                    <circle cx="145" cy="48" r="12"/>
+                    <circle cx="185" cy="48" r="12"/>
+                    <circle cx="25" cy="149" r="12"/>
+                    <circle cx="65" cy="149" r="12"/>
+                    <circle cx="105" cy="149" r="12"/>
+                    <circle cx="145" cy="149" r="12"/>
+                    <circle cx="185" cy="149" r="12"/>
+                    <circle cx="25" cy="250" r="12"/>
+                    <circle cx="65" cy="250" r="12"/>
+                    <circle cx="105" cy="250" r="12"/>
+                    <circle cx="145" cy="250" r="12"/>
+                    <circle cx="185" cy="250" r="12"/>
+                </g>
+            </svg>
+        </div>
+
+      
+        <div class="artwork">
+            <h2>6. Polyline and Polygon</h2>
+            <svg width="200" height="300" viewBox="0 0 200 300">
+                <rect width="200" height="300" fill="#fffaf5"/>
+                <polyline points="0,0 35,35 0,70 35,105 0,140 35,175 0,210 35,245 0,280"
+                          fill="none" stroke="#ff8982" stroke-width="13"/>
+                <polyline points="200,0 165,35 200,70 165,105 200,140 165,175 200,210 165,245 200,280"
+                          fill="none" stroke="#ff8982" stroke-width="13"/>
+                <polygon points="55,35 100,75 145,35 170,65 130,105 170,145 100,190 30,145 70,105 30,65"
+                         fill="#08b8b1"/>
+                <polygon points="55,175 100,215 145,175 170,205 130,245 170,275 100,295 30,275 70,245 30,205"
+                         fill="#08b8b1"/>
+                <polyline points="45,15 80,45 45,75" fill="none" stroke="#ffcf35" stroke-width="8"/>
+                <polyline points="155,125 120,155 155,185" fill="none" stroke="#ffcf35" stroke-width="8"/>
+            </svg>
+        </div>
+
+       
+        <div class="artwork">
+            <h2>7. All SVG Elements</h2>
+            <svg width="200" height="300" viewBox="0 0 200 300">
+                <rect width="200" height="300" fill="#e8e1dc"/>
+                <rect x="8" y="8" width="184" height="284" fill="#08b8b1"/>
+                <g stroke="#ff8982" stroke-width="4">
+                    <line x1="25" y1="10" x2="25" y2="175"/>
+                    <line x1="75" y1="10" x2="75" y2="175"/>
+                    <line x1="125" y1="10" x2="125" y2="175"/>
+                    <line x1="175" y1="10" x2="175" y2="175"/>
+                </g>
+                <g fill="#ff8982">
+                    <circle cx="25" cy="65" r="14"/>
+                    <circle cx="75" cy="95" r="18"/>
+                    <circle cx="125" cy="65" r="14"/>
+                    <circle cx="175" cy="95" r="18"/>
+                </g>
+                <g fill="#8b7770">
+                    <ellipse cx="100" cy="145" rx="25" ry="20"/>
+                </g>
+                <polygon points="8,205 35,180 62,205 89,180 116,205 143,180 170,205 192,185 192,292 8,292"
+                         fill="#8b7770"/>
+                <polyline points="8,235 35,210 62,235 89,210 116,235 143,210 170,235 192,215"
+                          fill="none" stroke="#ffcf35" stroke-width="9"/>
+                <g fill="#ff8982">
+                    <polygon points="35,225 55,240 55,265 35,280 15,265 15,240"/>
+                    <polygon points="100,225 120,240 120,265 100,280 80,265 80,240"/>
+                    <polygon points="165,225 185,240 185,265 165,280 145,265 145,240"/>
+                </g>
+                <ellipse cx="100" cy="250" rx="13" ry="22" fill="#b8aaa5"/>
+            </svg>
+        </div>
+
+    </div>
+</body>
+</html>
