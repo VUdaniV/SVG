@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated 300x300 SVG Object</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* SVG Keyframe Animations */
+        @keyframes floatRocket {
+            0%, 100% {
+                transform: translateY(0px) rotate(0deg);
+            }
+            50% {
+                transform: translateY(-10px) rotate(1.5deg);
+            }
+        }
+
+        @keyframes pulseFlame {
+            0%, 100% {
+                transform: scaleY(1) scaleX(1);
+                opacity: 0.95;
+            }
+            50% {
+                transform: scaleY(1.25) scaleX(0.88);
+                opacity: 1;
+            }
+        }
+
+        @keyframes orbitSpin {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        @keyframes twinkleStar {
+            0%, 100% {
+                opacity: 0.2;
+                transform: scale(0.8);
+            }
+            50% {
+                opacity: 1;
+                transform: scale(1.2);
+            }
+        }
+        .rocket-group {
+            animation: floatRocket 3.2s ease-in-out infinite;
+            transform-origin: 150px 150px;
+        }
+
+        .flame-group {
+            animation: pulseFlame 0.35s ease-in-out infinite;
+            transform-origin: 150px 212px;
+        }
+
+        .orbit-ring {
+            animation: orbitSpin 14s linear infinite;
+            transform-origin: 150px 150px;
+        }
+
+        .star-1 { animation: twinkleStar 2.1s ease-in-out infinite; transform-origin: 65px 75px; }
+        .star-2 { animation: twinkleStar 2.8s ease-in-out infinite 0.5s; transform-origin: 235px 85px; }
+        .star-3 { animation: twinkleStar 1.9s ease-in-out infinite 1.1s; transform-origin: 75px 225px; }
+        .star-4 { animation: twinkleStar 2.5s ease-in-out infinite 0.8s; transform-origin: 225px 215px; }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen flex flex-col items-center justify-center p-4">
+    <main class="max-w-md w-full bg-slate-900/90 border border-slate-800 rounded-3xl shadow-2xl p-6 sm:p-8 flex flex-col items-center text-center">
+        
+        
+        <div class="mb-6">
+            <span class="inline-block px-3 py-1 text-xs font-semibold tracking-wider uppercase rounded-full bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 mb-2">
+                SVG Graphics Project
+            </span>
+            <h1 class="text-2xl font-bold text-white tracking-tight">Cosmic Explorer SVG</h1>
+            <p class="text-sm text-slate-400 mt-1">300 &times; 300 Animated Vector Object</p>
+        </div>
+
+        
+        <div id="svg-wrapper" class="relative rounded-2xl overflow-hidden shadow-inner border border-slate-700/70 bg-slate-950 flex items-center justify-center">
+            
+            <svg id="animated-svg" width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated Space Rocket SVG">
+                <defs>
+                    
+                    <radialGradient id="spaceGrad" cx="50%" cy="45%" r="65%">
+                        <stop offset="0%" stop-color="#1e1b4b"/>
+                        <stop offset="60%" stop-color="#0f172a"/>
+                        <stop offset="100%" stop-color="#020617"/>
+                    </radialGradient>
+
+                    
+                    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#f8fafc"/>
+                        <stop offset="55%" stop-color="#e2e8f0"/>
+                        <stop offset="100%" stop-color="#94a3b8"/>
+                    </linearGradient>
+
+                   
+                    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#f43f5e"/>
+                        <stop offset="100%" stop-color="#be123c"/>
+                    </linearGradient>
+
+                  
+                    <radialGradient id="windowGrad" cx="35%" cy="35%" r="65%">
+                        <stop offset="0%" stop-color="#7dd3fc"/>
+                        <stop offset="70%" stop-color="#0284c7"/>
+                        <stop offset="100%" stop-color="#0369a1"/>
+                    </radialGradient>
+
+                    
+                    <linearGradient id="flameGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#fef08a"/>
+                        <stop offset="45%" stop-color="#f97316"/>
+                        <stop offset="100%" stop-color="#ef4444" stop-opacity="0"/>
+                    </linearGradient>
+
+                    
+                    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+                        <feGaussianBlur stdDeviation="4" result="blur"/>
+                        <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+                    </filter>
+                </defs>
+
+               
+                <rect width="300" height="300" fill="url(#spaceGrad)"/>
+
+               
+                <circle cx="150" cy="150" r="95" fill="#4f46e5" opacity="0.12" filter="url(#glow)"/>
+
+               
+                <g fill="#ffffff">
+                    
+                    <path class="star-1" d="M65 65 L67 73 L75 75 L67 77 L65 85 L63 77 L55 75 L63 73 Z"/>
+                    
+                    <path class="star-2" d="M235 77 L237 83 L243 85 L237 87 L235 93 L233 87 L227 85 L233 83 Z"/>
+                  
+                    <circle class="star-3" cx="75" cy="225" r="3" fill="#93c5fd"/>
+                   
+                    <circle class="star-4" cx="225" cy="215" r="3.5" fill="#fde047"/>
+                   
+                    <circle cx="45" cy="145" r="1.5" opacity="0.5"/>
+                    <circle cx="255" cy="155" r="1.5" opacity="0.5"/>
+                    <circle cx="110" cy="40" r="1.5" opacity="0.4"/>
+                    <circle cx="195" cy="260" r="1.5" opacity="0.4"/>
+                </g>
+
+                
+                <g class="orbit-ring">
+                    <circle cx="150" cy="150" r="112" fill="none" stroke="#6366f1" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.45"/>
+                   
+                    <circle cx="150" cy="38" r="6" fill="#38bdf8" filter="url(#glow)"/>
+                    <circle cx="150" cy="38" r="3" fill="#e0f2fe"/>
+                </g>
+
+              
+                <g class="rocket-group">
+                   
+                    <g class="flame-group">
+                        <path d="M136 212 Q150 268 164 212 Z" fill="url(#flameGrad)"/>
+                        <path d="M142 212 Q150 245 158 212 Z" fill="#fef9c3"/>
+                    </g>
+
+                   
+                    <path d="M135 202 L165 202 L160 213 L140 213 Z" fill="#334155"/>
+
+                  
+                    <path d="M122 165 C100 175 95 198 98 212 C110 204 120 198 126 196 Z" fill="url(#accentGrad)"/>
+                    <path d="M178 165 C200 175 205 198 202 212 C190 204 180 198 174 196 Z" fill="url(#accentGrad)"/>
+
+                    
+                    <path d="M150 68 C178 102 182 155 174 202 L126 202 C118 155 122 102 150 68 Z" fill="url(#bodyGrad)"/>
+
+                   
+                    <path d="M150 68 C161 82 168 96 171 108 L129 108 C132 96 139 82 150 68 Z" fill="url(#accentGrad)"/>
+
+                  
+                    <rect x="147" y="172" width="6" height="36" rx="3" fill="#be123c"/>
+
+                    <circle cx="150" cy="140" r="18" fill="#475569"/>
+                    <circle cx="150" cy="140" r="13" fill="url(#windowGrad)"/>
+                   
+                    <path d="M142 134 A9 9 0 0 1 153 130" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+                </g>
+            </svg>
+        </div>
+    </main>
+</body>
+</html>
